@@ -8,7 +8,7 @@ public class Database {
     private static final String HOST = "localhost";
     private static final String PORT = "3306";
     private static final String USERNAME = "root";
-    private static final String PASSWORD = "";
+    private static final String PASSWORD = "Ml.Chumba.Pass";
 
     private static String databaseName = "messenger";
 
